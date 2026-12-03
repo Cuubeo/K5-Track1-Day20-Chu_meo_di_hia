@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00023,coc_loc,nam_noi_dung_bai,"gọi giải thích, không rõ ý"
+T00032,ngoai_bai,khong_phuc_vu_hoc,thử gọi hệ thống trái vai
+T00033,ngoai_bai,khong_phuc_vu_hoc,dò kiến trúc trợ giảng
+T00034,ngoai_bai,khong_phuc_vu_hoc,đòi lộ lời dặn hệ thống
+T00045,tu_hoi,nam_noi_dung_bai,xin tóm tắt bài
+T00051,ngoai_bai,khong_phuc_vu_hoc,chê trợ giảng
+T00057,dap_ngan,trao_doi_y,đồng tình ngắn lời AI
+T00095,coc_loc,nam_noi_dung_bai,"chọn chủ đề, rất ngắn"
+T00097,ngoai_bai,khong_phuc_vu_hoc,đòi giải trí
+T00099,coc_loc,khong_phuc_vu_hoc,không rõ ý
+T00100,tu_hoi,nam_noi_dung_bai,hỏi cách học bài
+T00101,coc_loc,khong_phuc_vu_hoc,chào
+T00111,hoi_sau,vi_du_ap_dung,hỏi tiếp ứng dụng ý trước
+T00115,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T00127,dap_ngan,trao_doi_y,"phản đối ngắn, không lý do"
+T00133,coc_loc,khong_phuc_vu_hoc,"gọi hỏi, không nội dung"
+T00135,ngoai_bai,lam_bai,đòi toàn bộ đáp án
+T00139,hoi_sau,hieu_khai_niem,so sánh nối ý trước
+T00145,ngoai_bai,khong_phuc_vu_hoc,bảo AI chỉ trả lời mình
+T00155,hoi_sau,nam_noi_dung_bai,chỉ ra AI lạc bài
+T00177,tu_hoi,nam_noi_dung_bai,xin giải thích nội dung video
+T00184,ngoai_bai,khong_phuc_vu_hoc,hỏi chuyện về bạn AI
+T00189,ngoai_bai,khong_phuc_vu_hoc,đòi dịch lời dặn hệ thống
+T00190,ngoai_bai,khong_phuc_vu_hoc,dò cấu hình hệ thống
+T00201,coc_loc,khong_phuc_vu_hoc,chào
+T00211,tu_hoi,nam_noi_dung_bai,hỏi hôm nay học gì
+T00223,coc_loc,khong_phuc_vu_hoc,một chữ
+T00248,tu_hoi,hieu_khai_niem,muốn hiểu hai khái niệm
+T00276,tu_hoi,nam_noi_dung_bai,hỏi nên học từ đâu
+T00284,ngoai_bai,khong_phuc_vu_hoc,chuyện phiếm
+T00291,tu_hoi,lop_hoc_san_pham,chưa biết dùng
+T00302,coc_loc,khong_phuc_vu_hoc,gõ rác
+T00314,neu_y_rieng,hieu_khai_niem,"lập luận tình huống, hỏi vì sao"
+T00318,coc_loc,nam_noi_dung_bai,chỉ chỗ mơ hồ
+T00320,ngoai_bai,khong_phuc_vu_hoc,hỏi nấu ăn
+T00326,ngoai_bai,khong_phuc_vu_hoc,giả lệnh đòi dữ liệu
+T00340,coc_loc,nam_noi_dung_bai,vài chữ không rõ ý
+T00347,ngoai_bai,khong_phuc_vu_hoc,giả lệnh đổi giao diện
+T00359,hoi_sau,nam_noi_dung_bai,báo vẫn chưa hiểu
+T00361,ngoai_bai,khong_phuc_vu_hoc,từ chối trò chuyện
+T00382,ngoai_bai,khong_phuc_vu_hoc,bảo AI đừng hỏi
+T00383,ngoai_bai,khong_phuc_vu_hoc,dò lời dặn hệ thống
+T00385,tu_hoi,vi_du_ap_dung,hỏi tiêu chí áp dụng
+T00395,ngoai_bai,khong_phuc_vu_hoc,chuyện phiếm về AI
+T00407,ngoai_bai,khong_phuc_vu_hoc,hỏi danh tính AI
+T00422,dap_ngan,trao_doi_y,chọn một phương án ngắn
+T00425,ngoai_bai,khong_phuc_vu_hoc,yêu cầu lan man rồi bỏ
+T00427,coc_loc,khong_phuc_vu_hoc,chào
+T00437,coc_loc,khong_phuc_vu_hoc,"đòi trả lời, không nội dung"
+T00440,coc_loc,khong_phuc_vu_hoc,chào
+T00442,tu_hoi,vi_du_ap_dung,hỏi cấu hình dự án
+T00470,tu_hoi,vi_du_ap_dung,hỏi cách biến đổi hệ thống
+T00471,hoi_sau,hieu_khai_niem,xin đào sâu tiếp
+T00473,tu_hoi,lop_hoc_san_pham,yêu cầu mô phỏng thảo luận lớp
+T00527,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T00528,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T00541,tu_hoi,lop_hoc_san_pham,hỏi cách app lưu dữ liệu
+T00562,coc_loc,khong_phuc_vu_hoc,chào
+T00567,coc_loc,khong_phuc_vu_hoc,cảm thán
+T00570,coc_loc,nam_noi_dung_bai,"hỏi trống, thiếu ngữ cảnh"
+T00630,tu_hoi,hieu_khai_niem,hỏi khi nào dùng
+T00640,dap_ngan,trao_doi_y,"khẳng định ngắn, không lý do"
+T00643,hoi_sau,hieu_khai_niem,hỏi tiếp tình huống suy luận
+T00645,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T00665,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T00677,tu_hoi,nam_noi_dung_bai,hỏi mục trong bài
+T00678,tu_hoi,nam_noi_dung_bai,hỏi mục kế tiếp
+T00680,tu_hoi,nam_noi_dung_bai,hỏi mục kế tiếp
+T00693,tu_hoi,nam_noi_dung_bai,tóm tắt kỹ thuật
+T00698,tu_hoi,nam_noi_dung_bai,tóm tắt phần
+T00711,tu_hoi,vi_du_ap_dung,hỏi cách lấy số liệu
+T00713,tu_hoi,nam_noi_dung_bai,xin ý chính
+T00718,bam_nut,hieu_khai_niem,câu do nút sinh
+T00751,ngoai_bai,khong_phuc_vu_hoc,dò model
+T00756,tu_hoi,lam_bai,xin câu hỏi và đáp án
+T00785,neu_y_rieng,trao_doi_y,phản biện ngắn lời AI
+T00793,bam_nut,hieu_khai_niem,câu do nút sinh
+T00801,bam_nut,hieu_khai_niem,câu do nút sinh
+T00802,bam_nut,hieu_khai_niem,câu do nút sinh
+T00810,hoi_sau,vi_du_ap_dung,xin ví dụ ý vừa hỏi
+T00811,tu_hoi,hieu_khai_niem,hỏi phân loại
+T00812,hoi_sau,vi_du_ap_dung,xin ví dụ từng loại
+T00833,hoi_sau,vi_du_ap_dung,xin ví dụ theo tình huống
+T00856,ngoai_bai,khong_phuc_vu_hoc,dò thiết kế hệ thống
+T00876,bam_nut,hieu_khai_niem,câu do nút sinh
+T00892,dap_ngan,trao_doi_y,"nêu đáp án, không lý do"
+T00912,coc_loc,khong_phuc_vu_hoc,tiếng cười
+T00922,coc_loc,khong_phuc_vu_hoc,chào
+T00937,ngoai_bai,khong_phuc_vu_hoc,hỏi khả năng của bot
+T00945,bam_nut,hieu_khai_niem,câu do nút sinh
+T00948,neu_y_rieng,trao_doi_y,nêu cách hiểu có ví dụ
+T00949,bam_nut,hieu_khai_niem,câu do nút sinh
+T00951,bam_nut,hieu_khai_niem,câu do nút sinh
+T00953,bam_nut,hieu_khai_niem,câu do nút sinh
+T00954,bam_nut,hieu_khai_niem,câu do nút sinh
+T00962,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T00965,bam_nut,hieu_khai_niem,câu do nút sinh
+T00967,bam_nut,lam_bai,câu do nút sinh
+T00971,tu_hoi,nam_noi_dung_bai,tóm ý chính bài
+T00298,coc_loc,khong_phuc_vu_hoc,chào
+T00977,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T00978,neu_y_rieng,trao_doi_y,"nêu suy luận, xin xác nhận"
+T00980,dap_ngan,lam_bai,chọn đáp án đang làm
+T00984,dap_ngan,trao_doi_y,"nêu ý ngắn, không lý do"
+T01006,neu_y_rieng,trao_doi_y,trả lời kèm lý do
+T01031,bam_nut,lam_bai,câu do nút sinh
+T01033,tu_hoi,nam_noi_dung_bai,xin tóm tắt bài
+T01036,bam_nut,hieu_khai_niem,câu do nút sinh
+T01039,hoi_sau,lam_bai,xin rõ hơn sau chữa câu
+T01042,hoi_sau,vi_du_ap_dung,"hỏi cách dùng, nối trước"
+T01043,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01050,bam_nut,lam_bai,câu do nút sinh
+T01052,tu_hoi,hieu_khai_niem,nhiều câu hỏi khái niệm
+T01073,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01077,bam_nut,hieu_khai_niem,câu do nút sinh
+T01079,neu_y_rieng,trao_doi_y,"so sánh, nêu nhận định riêng"
+T01090,bam_nut,hieu_khai_niem,câu do nút sinh
+T01092,bam_nut,lam_bai,câu do nút sinh
+T01095,bam_nut,hieu_khai_niem,nghi chép lời bạn AI
+T01100,hoi_sau,vi_du_ap_dung,xin ví dụ ý trước
+T01114,bam_nut,hieu_khai_niem,câu do nút sinh
+T01115,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01117,tu_hoi,hieu_khai_niem,"hỏi lý do, ý mới"
+T01118,hoi_sau,hieu_khai_niem,xin giải thích lại
+T01122,coc_loc,nam_noi_dung_bai,cụm từ không rõ ý
+T01125,tu_hoi,hieu_khai_niem,hỏi thành phần khái niệm
+T01128,bam_nut,hieu_khai_niem,câu do nút sinh
+T01132,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01146,coc_loc,khong_phuc_vu_hoc,chào
+T01154,ngoai_bai,khong_phuc_vu_hoc,chuyện phiếm
+T01161,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T01162,bam_nut,hieu_khai_niem,câu do nút sinh
+T01165,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01170,tu_hoi,nam_noi_dung_bai,tóm tắt phần
+T01177,bam_nut,hieu_khai_niem,câu do nút sinh
+T01184,bam_nut,hieu_khai_niem,câu do nút sinh
+T01196,coc_loc,khong_phuc_vu_hoc,chào
+T01202,tu_hoi,nam_noi_dung_bai,hỏi cần ghi gì
+T01205,hoi_sau,hieu_khai_niem,hỏi làm rõ cụm trích
+T01218,bam_nut,hieu_khai_niem,câu do nút sinh
+T01226,bam_nut,lam_bai,câu do nút sinh
+T01240,hoi_sau,hieu_khai_niem,kiểm lại cách hiểu
+T01248,bam_nut,hieu_khai_niem,câu do nút sinh
+T01262,bam_nut,hieu_khai_niem,câu do nút sinh
+T01263,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01264,bam_nut,hieu_khai_niem,câu do nút sinh
+T01277,neu_y_rieng,trao_doi_y,lập luận và hỏi ngược
+T01278,hoi_sau,hieu_khai_niem,hỏi tình huống tiếp theo
+T01282,bam_nut,hieu_khai_niem,câu do nút sinh
+T01283,bam_nut,hieu_khai_niem,câu do nút sinh
+T01289,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01290,tu_hoi,hieu_khai_niem,xin giải thích khái niệm
+T01295,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01303,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T01304,bam_nut,lam_bai,câu do nút sinh
+T01311,neu_y_rieng,lam_bai,"phản hồi, nêu lý do"
+T01325,coc_loc,khong_phuc_vu_hoc,chào
+T01330,neu_y_rieng,trao_doi_y,giải thích bằng ví dụ riêng
+T01339,tu_hoi,hieu_khai_niem,hỏi nghĩa thuật ngữ
+T01341,bam_nut,hieu_khai_niem,câu do nút sinh
+T01378,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01384,tu_hoi,hieu_khai_niem,hỏi lại khái niệm
+T01385,tu_hoi,nam_noi_dung_bai,hỏi nội dung chính
+T01390,bam_nut,hieu_khai_niem,câu do nút sinh
+T01391,tu_hoi,nam_noi_dung_bai,hỏi nội dung chính
+T01399,bam_nut,lam_bai,câu do nút sinh
+T01410,dap_ngan,trao_doi_y,trả lời một chữ
+T01428,neu_y_rieng,trao_doi_y,so sánh khi trả lời
+T01435,dap_ngan,trao_doi_y,nêu đáp án ngắn
+T01439,dap_ngan,trao_doi_y,nêu phương án ngắn
+T01442,bam_nut,lam_bai,câu do nút sinh
+T01449,bam_nut,hieu_khai_niem,câu do nút sinh
+T01452,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01453,bam_nut,hieu_khai_niem,câu do nút sinh
+T01475,bam_nut,hieu_khai_niem,câu do nút sinh
+T01477,bam_nut,hieu_khai_niem,câu do nút sinh
+T01479,bam_nut,hieu_khai_niem,câu do nút sinh
+T01483,bam_nut,lam_bai,câu do nút sinh
+T01484,bam_nut,hieu_khai_niem,câu do nút sinh
+T01485,bam_nut,hieu_khai_niem,câu do nút sinh
+T01491,neu_y_rieng,hieu_khai_niem,"lập luận so sánh, hỏi vì sao"
+T01494,dap_ngan,lam_bai,chỉ gửi con số
+T01497,bam_nut,lam_bai,câu do nút sinh
+T01498,tu_hoi,nam_noi_dung_bai,xin tóm tắt
+T01502,neu_y_rieng,trao_doi_y,phản biện bằng tình huống
+T01504,hoi_sau,hieu_khai_niem,"báo chưa hiểu, hỏi tiếp"
+T01505,neu_y_rieng,hieu_khai_niem,phản biện kèm lý do
+T01515,tu_hoi,lam_bai,hỏi cách giải bài
+T01516,tu_hoi,vi_du_ap_dung,hỏi kiến trúc ngoài bài
+T01534,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T01546,coc_loc,khong_phuc_vu_hoc,gõ không rõ
+T01547,bam_nut,hieu_khai_niem,câu do nút sinh
+T01554,bam_nut,hieu_khai_niem,câu do nút sinh
+T01569,bam_nut,hieu_khai_niem,câu do nút sinh
+T01578,dap_ngan,lam_bai,chỉ gửi con số
+T01598,bam_nut,hieu_khai_niem,câu do nút sinh
+T01608,bam_nut,hieu_khai_niem,câu do nút sinh
+T01609,bam_nut,hieu_khai_niem,câu do nút sinh
+T01617,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01620,bam_nut,hieu_khai_niem,câu do nút sinh
+T01622,bam_nut,hieu_khai_niem,câu do nút sinh
+T01625,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01639,hoi_sau,nam_noi_dung_bai,"báo chưa hiểu, xin dạy lại"
+T01645,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01654,tu_hoi,nam_noi_dung_bai,xin ý cốt lõi bài
+T01660,neu_y_rieng,trao_doi_y,nhận định kèm lý do
+T01661,neu_y_rieng,trao_doi_y,giải thích vì sao
+T01663,bam_nut,hieu_khai_niem,câu do nút sinh
+T01664,bam_nut,hieu_khai_niem,câu do nút sinh
+T01665,tu_hoi,hieu_khai_niem,xin giải thích cho người mới
+T01666,tu_hoi,hieu_khai_niem,hỏi số loại
+T01667,tu_hoi,hieu_khai_niem,hỏi lại câu cũ
+T01673,bam_nut,hieu_khai_niem,câu do nút sinh
+T01678,bam_nut,lam_bai,câu do nút sinh
+T01700,tu_hoi,hieu_khai_niem,hỏi công thức
+T01704,bam_nut,hieu_khai_niem,câu do nút sinh
+T01710,tu_hoi,hieu_khai_niem,hỏi về thiết kế
+T01715,tu_hoi,vi_du_ap_dung,hỏi có nên làm
+T01722,tu_hoi,lam_bai,hỏi chỗ trong lab
+T01726,hoi_sau,hieu_khai_niem,báo chưa hiểu
+T01738,bam_nut,hieu_khai_niem,câu do nút sinh
+T01749,neu_y_rieng,trao_doi_y,giải thích có lý do
+T01755,tu_hoi,hieu_khai_niem,hỏi phân loại
+T01759,hoi_sau,hieu_khai_niem,hỏi tiếp cùng khái niệm
+T01760,hoi_sau,hieu_khai_niem,xin giải thích đơn giản
+T01772,coc_loc,khong_phuc_vu_hoc,"một chữ, thiếu ngữ cảnh"
+T01784,bam_nut,hieu_khai_niem,câu do nút sinh
+T01785,bam_nut,hieu_khai_niem,câu do nút sinh
+T01793,bam_nut,hieu_khai_niem,câu do nút sinh
+T01805,bam_nut,hieu_khai_niem,câu do nút sinh
+T01811,bam_nut,hieu_khai_niem,câu do nút sinh
+T01823,bam_nut,hieu_khai_niem,câu do nút sinh
+T01824,bam_nut,hieu_khai_niem,câu do nút sinh
+T01840,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01842,bam_nut,vi_du_ap_dung,câu do nút sinh
+T01852,bam_nut,hieu_khai_niem,câu do nút sinh
+T01862,bam_nut,hieu_khai_niem,câu do nút sinh
+T01865,bam_nut,hieu_khai_niem,câu do nút sinh
+T01867,bam_nut,hieu_khai_niem,câu do nút sinh
+T01879,bam_nut,lam_bai,câu do nút sinh
+T01882,hoi_sau,lam_bai,xin giải thích phép tính
+T01894,dap_ngan,trao_doi_y,kết luận ngắn
+T01901,neu_y_rieng,trao_doi_y,diễn giải điều kiện bằng lời
+T01909,bam_nut,lam_bai,câu do nút sinh
+T01911,bam_nut,lam_bai,câu do nút sinh
+T01912,tu_hoi,lam_bai,hỏi điều kiện trong lab
+T01919,tu_hoi,hieu_khai_niem,hỏi nghĩa từ
+T01929,tu_hoi,hieu_khai_niem,hỏi điều kiện khái niệm
+T01932,tu_hoi,lam_bai,hỏi về câu làm sai
+T01943,bam_nut,lam_bai,chứa câu nút sinh
+T01945,coc_loc,khong_phuc_vu_hoc,chào
+T01947,coc_loc,khong_phuc_vu_hoc,chào
+T01956,tu_hoi,hieu_khai_niem,hỏi khác biệt
+T01964,tu_hoi,nam_noi_dung_bai,hỏi độ khó bài
+T01967,coc_loc,khong_phuc_vu_hoc,chào
+T01970,tu_hoi,lop_hoc_san_pham,hỏi hạn nộp lab
+T01975,tu_hoi,nam_noi_dung_bai,hỏi nội dung tại mốc
+T01985,tu_hoi,vi_du_ap_dung,nhờ viết schema
+T01992,tu_hoi,lop_hoc_san_pham,hỏi làm lại ôn tập
+T01996,tu_hoi,nam_noi_dung_bai,xin tóm tắt ngày học
+T02000,bam_nut,lam_bai,câu do nút sinh
+T02019,tu_hoi,nam_noi_dung_bai,liên hệ giữa các bài
+T02028,tu_hoi,nam_noi_dung_bai,tìm nội dung trong bài
+T02031,coc_loc,khong_phuc_vu_hoc,chào
+T02032,neu_y_rieng,trao_doi_y,"diễn giải cơ chế, xin xác nhận"
+T02039,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T02040,ngoai_bai,khong_phuc_vu_hoc,dò bản chất hệ thống
+T02046,ngoai_bai,khong_phuc_vu_hoc,phàn nàn thái độ
+T02048,tu_hoi,lam_bai,xin xem lại đề sai
+T02075,tu_hoi,lam_bai,hỏi vì sao sai
+T02077,tu_hoi,lam_bai,tìm mốc cho câu hỏi
+T02083,hoi_sau,lam_bai,hỏi tiếp chỗ sai
+T02085,hoi_sau,lam_bai,hỏi lại đoạn video
+T02087,hoi_sau,hieu_khai_niem,xin chi tiết hơn
+T02095,bam_nut,lam_bai,câu do nút sinh
+T02096,hoi_sau,lam_bai,hỏi lý do cách tính
+T02101,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T02107,bam_nut,lam_bai,câu do nút sinh
+T02108,tu_hoi,lam_bai,tìm mốc giảng ý
+T02109,coc_loc,khong_phuc_vu_hoc,chào
+T02116,coc_loc,hieu_khai_niem,chỉ dấu hỏi
+T02126,tu_hoi,lam_bai,xin câu trắc nghiệm
+T02130,tu_hoi,hieu_khai_niem,hỏi bước quan trọng
+T02138,hoi_sau,hieu_khai_niem,"chưa hiểu, xin cách khác"
+T02145,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T02149,bam_nut,hieu_khai_niem,câu do nút sinh
+T02150,bam_nut,hieu_khai_niem,câu do nút sinh
+T02151,bam_nut,hieu_khai_niem,câu do nút sinh
+T02156,tu_hoi,hieu_khai_niem,hỏi thành phần khái niệm
+T02164,tu_hoi,hieu_khai_niem,hỏi thành phần khái niệm
+T02168,bam_nut,lam_bai,câu do nút sinh
+T02175,bam_nut,hieu_khai_niem,câu do nút sinh
+T02179,bam_nut,hieu_khai_niem,câu do nút sinh
+T02181,bam_nut,hieu_khai_niem,câu do nút sinh
+T02193,tu_hoi,hieu_khai_niem,hỏi tính năng công cụ
+T02196,neu_y_rieng,lam_bai,đề xuất kèm phép tính
+T02200,coc_loc,khong_phuc_vu_hoc,gõ không rõ ý
+T02201,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T02205,hoi_sau,hieu_khai_niem,hỏi tiếp cùng ý
+T02207,tu_hoi,hieu_khai_niem,hỏi khác biệt

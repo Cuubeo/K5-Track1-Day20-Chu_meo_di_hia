@@ -24,14 +24,22 @@ Câu trả lời đó có giúp bạn hiểu không, vì sao:  Có một phần:
 
 ## Core Action Card (Bước 2)
 
-**Core job của người học:**
+**Core job của người học:** Hiểu được các ý chính của bài trước buổi lớp, để vào lớp theo kịp, hỏi được và làm được bài.
 
 | | Core action (ai · làm gì · với cái gì · thế nào là xong) | Core value event | Vì sao không phải chỉ là thao tác |
 |---|---|---|---|
-| Cả Preclass | | | |
-| Xem video | | | |
-| Trợ giảng AI | | | |
-| Sổ hiểu bài | | | |
+| Cả Preclass | Người học · học và tự diễn đạt · một bài của ngày học · xong khi đã xem ≥ 70% một video của bài và có ít nhất 1 lần dùng lời của mình (viết ý trong sổ, trả lời bạn học AI, hoặc tự gõ câu hỏi) | Một người học trong một `ngay_hoc` đạt cả hai điều kiện | Vào Lớp học AI hay mở video chưa cho thấy đã tiếp thu. Cần cả xem lẫn tự xử lý nội dung |
+| Xem video | Người học · xem · một video bài giảng · xong khi các đoạn đã phát (gộp, không tính trùng) ≥ 70% độ dài | `cac_doan_da_xem` trong `video_segments_flushed`, gộp rồi chia `do_dai_giay`, đạt ≥ 70% | `video_opened` xảy ra cả khi mở rồi bỏ. Thử thực tế: xem đến 3:50 / 6:10 (khoảng 62% nếu không tua) vẫn chưa đạt |
+| Trợ giảng AI | Người học · tự hỏi hoặc trả lời · về một chỗ trong bài · xong khi nhận câu trả lời rồi gửi tiếp một tin tự viết cho thấy đang xử lý nội dung (diễn đạt lại, áp dụng, hỏi sâu hơn) | `05_tutor_chat`: cùng `ma_hv`, cùng `ngay_hoc`, có tin tự viết tiếp theo trong 30 phút | "AI đã trả lời" chỉ là output. Thử thực tế: câu trả lời về temperature = 0 chỉ giúp một phần. Câu tự điền khi bôi đen slide chưa phải lời người học |
+| Sổ hiểu bài | Người học · viết lại bằng lời mình · một ý chính · xong khi đã viết và nhận được nhận xét của Snoop | `so_hieu_bai_reviewed` (`che_do` = `viet`); mạnh hơn nếu sau đó sửa và nhờ nhận xét lại, hoặc ôn lại ý đó | `so_hieu_bai_opened` chỉ là mở tab (lúc mở, `so_y_da_viet` = 0). Được nhận xét chưa chắc là hiểu đúng, cần đọc `snoop_nhan_xet` |
+
+**Lựa chọn và giới hạn:**
+- Ngưỡng 70% và cửa sổ 30 phút do nhóm chọn. Chặng 2 sẽ so thêm ngưỡng khác.
+- Câu do app tự điền không tính là tin tự viết.
+- Data dictionary không mô tả sự kiện ghi đáp án câu hỏi giữa video, nên chưa dùng được làm bằng chứng hiểu bài.
+- Sổ hiểu bài chỉ có từ 17/11, nên không bắt buộc trong core action của cả Preclass.
+- Cột `video` ở file 05 khác mã video ở file 03/04, nên nối theo `ma_hv` + `ngay_hoc` (`ngay_hoc` của video lấy từ file 03).
+- Các event trên chỉ là proxy, log không chứng minh được "đã hiểu".
 
 ## Kết luận nhịp (Bước 3)
 

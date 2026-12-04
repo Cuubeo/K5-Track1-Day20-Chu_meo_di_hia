@@ -164,6 +164,12 @@ Thẻ trợ giảng chưa loại `coc_loc` và `ngoai_bai` như đề xuất ở
 - **Sổ hiểu bài:** từ 17/11, 317 người hoạt động → 115 mở sổ → 27 viết → 25 được nhận xét → 15 nhờ nhận xét lại. Ngày 27/11 có 45 người mở, cao gấp khoảng 4 lần ngày khác.
 
 ### C. Phân nhóm người dùng (điền ở Chặng 4)
+Chi tiết ở `4-segments.md`. Chia 683 người hoạt động thành ba nhóm:
+- **Ghé qua:** ≤ 2 ngày có hoạt động, 56,5% (386 người).
+- **Học đều:** ≥ 3 ngày, 39,1% (267 người).
+- **Học chủ động:** ≥ 5 ngày và (≥ 10 tin tự viết hoặc ≥ 2 ý trong sổ), 4,4% (30 người).
+
+Tỷ lệ cặp người × video xem hết là 10,5%, 48,6% và 65,3% theo thứ tự ba nhóm. Tỷ lệ đáp lời bạn học AI là 0,2%, 0,4% và 3,7%. Nhóm Học đều có 42,3% tin là câu do nút điền.
 
 ### Ba insight
 
@@ -176,4 +182,4 @@ Thẻ trợ giảng chưa loại `coc_loc` và `ngoai_bai` như đề xuất ở
 **Giả thuyết ở Bước 1:**
 1. Activation ngay ngày đầu thì retention tuần 1 cao hơn: **chưa đủ data để nói** (27,9%, 19/68 so với 26,9%, 28/104).
 2. Người có tin tự viết xem hết nhiều hơn: **đúng về tương quan** (54,1% so với 30,0%), không chứng minh nhân quả.
-3. Tin nhằm hiểu khái niệm nhiều hơn lấy đáp án: **đúng chiều theo nhãn model** (43,0% so với 13,3%, n = 300), chưa kiểm với nhãn tay.
+3. Tin nhằm hiểu khái niệm nhiều hơn lấy đáp án: **đúng chiều theo nhãn model** (43,0% so với 13,3%, n = 300). Nhãn A của model đã kiểm với nhãn tay, khớp 29/30; nhãn B chưa kiểm tay.

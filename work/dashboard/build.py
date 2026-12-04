@@ -18,6 +18,8 @@ N["t"] = pd.to_datetime(N.tao_luc_vn)
 EXCLUDE = ["dev", "labcoach-k3"]
 LAUNCH = pd.Timestamp("2026-11-17")
 COMMON = pd.Timestamp("2026-10-07")
+# Chặng 4: Học chủ động = ≥ SEG_DAYS ngày có hoạt động VÀ (≥ SEG_OWN tin tự viết HOẶC ≥ SEG_NB ý trong sổ)
+SEG_DAYS, SEG_OWN, SEG_NB = 5, 10, 2
 END = pd.Timestamp("2026-11-30")
 DUR = VID.set_index("video").do_dai_giay.dropna()
 # Hai câu app tự điền (data dictionary, file 05), có thể có @tên đứng trước
@@ -201,7 +203,54 @@ def compute(excluded):
     lab = pd.read_csv(ROOT / "work" / "3-labeling" / "labels.csv", encoding="utf-8-sig")
     share = (lab.nhan_A.value_counts(normalize=True) * 100).round(1)
     r["labels"] = dict(n=len(lab), a=[[k, float(x)] for k, x in share.items()])
+    r["seg"] = segments(acts, Po, c, a, n, e, cc, shown, since, learners)
     return r, Po
+
+
+def segment_of(U, days=SEG_DAYS, own=SEG_OWN, nb=SEG_NB):
+    pro = (U.days >= days) & ((U.own >= own) | (U.nb >= nb))
+    return pd.Series(["Ghé qua" if d <= 2 else "Học đều" for d in U.days], index=U.index).mask(pro, "Học chủ động")
+
+
+def segments(acts, Po, c, a, n, e, cc, shown, since, L):
+    """Chặng 4: chia người hoạt động theo số ngày có hoạt động, số tin tự viết, số ý trong sổ."""
+    U = pd.DataFrame(index=sorted(set(acts.ma_hv)))
+    U["days"] = acts.groupby("ma_hv").day.nunique()
+    U["own"] = c[~c.button].groupby("ma_hv").size()
+    U["btn"] = c[c.button].groupby("ma_hv").size()
+    U["nb"] = n.groupby("ma_hv").size()
+    U["done"] = Po[Po.t80.notna()].groupby("ma_hv").size()
+    U = U.fillna(0).astype(int)
+    U["seg"] = segment_of(U)
+    out = dict(rows=[], sens=[])
+    opened_nb = set(e[e.su_kien == "so_hieu_bai_opened"].ma_hv)
+    rep = cc.dropna(subset=["dang_tra_loi_loi_ai_ma"])[["ma_hv", "dang_tra_loi_loi_ai_ma"]].drop_duplicates()
+    for g in ["Ghé qua", "Học đều", "Học chủ động"]:
+        ids = set(U[U.seg == g].index)
+        G = U.loc[sorted(ids)]
+        po = Po[Po.ma_hv.isin(ids)]
+        sh = shown[shown.ma_hv.isin(ids)]
+        hit = sh.merge(rep, left_on=["ma_hv", "loi_ai_ma"], right_on=["ma_hv", "dang_tra_loi_loi_ai_ma"])
+        msgs = c[c.ma_hv.isin(ids)]
+        sn = ids & since
+        out["rows"].append(dict(
+            seg=g, n=pct(len(ids), len(U)),
+            med_days=float(G.days.median()),
+            pairs_done=pct(po.t80.notna().sum(), len(po)),
+            med_done=float(G.done.median()),
+            any_own=pct((G.own > 0).sum(), len(G)),
+            med_own=float(G.own.median()),
+            btn_share=pct(msgs.button.sum(), len(msgs)),
+            reply=pct(len(hit), len(sh)),
+            nb_open=pct(len(opened_nb & sn), len(sn)),
+            nb_write=pct(len(set(n.ma_hv) & sn), len(sn))))
+    for d, o, b in [(5, 10, 2), (4, 10, 2), (3, 10, 2), (5, 8, 2), (5, 15, 2), (5, 10, 99)]:
+        out["sens"].append([d, o, b, int((segment_of(U, d, o, b) == "Học chủ động").sum())])
+    pro = U[U.seg == "Học chủ động"].join(L.set_index("ma_hv").nhom_lop)
+    out["pro_groups"] = pro.nhom_lop.value_counts().to_dict()
+    out["pro_btn_heavy"] = int((pro.btn > pro.own).sum())
+    out["pro_ids"] = pro.sort_values(["own", "nb"], ascending=False).index.tolist()
+    return out
 
 
 R, PO = compute(EXCLUDE)
@@ -233,7 +282,7 @@ svg{width:100%;height:auto;font-size:11px;fill:#5b6474}table{border-collapse:col
 <h3>Trợ giảng AI: được hỏi ở đoạn nào của bài?</h3><div class="sub" id="scnote"></div><div id="scatter"></div>
 <div class="sub" id="lab"></div>
 <h3>Sổ hiểu bài: từ ngày ra mắt, ai dùng tới đâu?</h3><div class="sub" id="nbnote"></div><div id="nb"></div>
-<h2>C. Phân nhóm người dùng</h2><p class="sub">Làm ở Chặng 4.</p>
+<h2>C. Phân nhóm người dùng</h2><p class="sub" id="segnote"></p><div id="seg"></div><p class="sub" id="segsens"></p>
 <script>
 const R=__DATA__;
 const $=id=>document.getElementById(id), p=x=>String(x[2]).replace('.',',')+'%', n=x=>x[0].toLocaleString('vi')+' / '+x[1].toLocaleString('vi');
@@ -266,7 +315,7 @@ for(let s=0;s<=mx;s+=60)b+=text(X(s),Y(days)+24,(s/60)+(s==mx?'+ phút':' phút'
 R.scatter.forEach((d,i)=>b+=`<circle cx="${X(d[0])}" cy="${Y(d[1])+(i%7-3)}" r="2.2" fill="${d[2]?'#d9822b':'#2f5f9e'}" opacity=".45"/>`);
 $('scatter').innerHTML=svg(Y(days)+30,b);
 $('scnote').innerHTML=`Mỗi chấm một tin có vị trí (${n(R.scatter_n)} tin). <span style="color:#2f5f9e">● tự viết</span> · <span style="color:#d9822b">● do nút điền</span>. Tỷ lệ đáp lời bạn học AI: ${p(R.reply_rate)} (${n(R.reply_rate)} lời đã hiện, từ 07/10).`}
-$('lab').textContent='Mức chủ động (mẫu ngẫu nhiên n = '+R.labels.n+' tin, model gắn nhãn A, chưa kiểm với nhãn tay): '+R.labels.a.map(x=>x[0]+' '+String(x[1]).replace('.',',')+'%').join(' · ');
+$('lab').textContent='Mức chủ động (mẫu ngẫu nhiên n = '+R.labels.n+' tin, model gắn nhãn A, khớp nhãn tay 29/30): '+R.labels.a.map(x=>x[0]+' '+String(x[1]).replace('.',',')+'%').join(' · ');
 // notebook
 {const d=R.nb_daily,mx=Math.max(...d.open,1),X=i=>60+i*72,Y=v=>180-v/mx*150;let b='';
 [0,Math.round(mx/2),mx].forEach(v=>b+=line(50,Y(v),1040,Y(v))+text(44,Y(v)+4,v,'end'));
@@ -274,6 +323,12 @@ d.days.forEach((day,i)=>{[['open','#b8c7de'],['write','#2f5f9e'],['rewrite','#d9
 const f=R.nb_funnel;
 $('nb').innerHTML=svg(202,b)+`<table><tr><th>Hoạt động từ 17/11</th><th>Mở sổ</th><th>Viết ≥1 ý</th><th>Được nhận xét</th><th>Nhờ nhận xét lại</th></tr><tr><td>${f.active_since}</td><td>${f.opened}</td><td>${f.wrote}</td><td>${f.reviewed}</td><td>${f.rewrote}</td></tr></table>`;
 $('nbnote').innerHTML='Số người mỗi ngày: <span style="color:#7f94b5">■ mở sổ</span> · <span style="color:#2f5f9e">■ viết</span> · <span style="color:#d9822b">■ viết lại sau nhận xét</span>'}
+// segments
+{const S=R.seg,q=x=>`${p(x)} <span class="sub">(${n(x)})</span>`,v=x=>String(x).replace('.',',');
+$('segnote').innerHTML='Chia người hoạt động (n = '+R.active+'). <b>Ghé qua</b>: ≤ 2 ngày có hoạt động. <b>Học chủ động</b>: ≥ 5 ngày VÀ (≥ 10 tin tự viết HOẶC ≥ 2 ý trong sổ). <b>Học đều</b>: còn lại (≥ 3 ngày). Cột in nghiêng dùng để chia nhóm nên không dùng để kết luận nhóm khác nhau.';
+$('seg').innerHTML=`<table><tr><th style="text-align:left">Nhóm</th><th>Số người (% người hoạt động)</th><th><i>Trung vị số ngày</i></th><th>Video: cặp đã mở xem hết</th><th>Video: trung vị số video xem hết</th><th><i>Có ≥ 1 tin tự viết</i></th><th>Tin do nút điền / mọi tin</th><th>Đáp lời bạn học AI (từ 07/10)</th><th>Sổ: mở (hoạt động từ 17/11)</th><th><i>Sổ: viết ≥ 1 ý</i></th></tr>`+
+S.rows.map(r=>`<tr><td style="text-align:left"><b>${r.seg}</b></td><td>${q(r.n)}</td><td>${v(r.med_days)}</td><td>${q(r.pairs_done)}</td><td>${v(r.med_done)}</td><td>${q(r.any_own)}</td><td>${q(r.btn_share)}</td><td>${q(r.reply)}</td><td>${q(r.nb_open)}</td><td>${q(r.nb_write)}</td></tr>`).join('')+'</table>';
+$('segsens').textContent='Đổi ngưỡng Học chủ động (ngày, tin tự viết, ý sổ → số người): '+S.sens.map(s=>`${s[0]}/${s[1]}/${s[2]==99?'không tính sổ':s[2]} → ${s[3]}`).join(' · ')+'. Nhóm lớp của Học chủ động: '+Object.entries(S.pro_groups).map(e=>e[0]+' '+e[1]).join(', ')+'.'}
 </script></html>"""
 
 (ROOT / "work" / "dashboard" / "dashboard.html").write_text(HTML.replace("__DATA__", json.dumps(R, ensure_ascii=False)), encoding="utf-8")

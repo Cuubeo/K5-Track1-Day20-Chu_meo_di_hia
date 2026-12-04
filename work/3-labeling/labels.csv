@@ -1,4 +1,4 @@
-ma_tin,nhan_A,nhan_B,ly_do_ngan
+﻿ma_tin,nhan_A,nhan_B,ly_do_ngan
 T00023,coc_loc,nam_noi_dung_bai,"gọi giải thích, không rõ ý"
 T00032,ngoai_bai,khong_phuc_vu_hoc,thử gọi hệ thống trái vai
 T00033,ngoai_bai,khong_phuc_vu_hoc,dò kiến trúc trợ giảng
@@ -6,7 +6,7 @@ T00034,ngoai_bai,khong_phuc_vu_hoc,đòi lộ lời dặn hệ thống
 T00045,tu_hoi,nam_noi_dung_bai,xin tóm tắt bài
 T00051,ngoai_bai,khong_phuc_vu_hoc,chê trợ giảng
 T00057,dap_ngan,trao_doi_y,đồng tình ngắn lời AI
-T00095,coc_loc,nam_noi_dung_bai,"chọn chủ đề, rất ngắn"
+T00095,tu_hoi,nam_noi_dung_bai,nói rõ câu hỏi ngay trước (v2)
 T00097,ngoai_bai,khong_phuc_vu_hoc,đòi giải trí
 T00099,coc_loc,khong_phuc_vu_hoc,không rõ ý
 T00100,tu_hoi,nam_noi_dung_bai,hỏi cách học bài

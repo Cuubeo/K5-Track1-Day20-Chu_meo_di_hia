@@ -62,7 +62,23 @@ ly_do_ngan tối đa 8 chữ, KHÔNG chép chữ của người học.
 ```
 
 ## Phiên bản 2 (sau khi sửa)
-Đã sửa gì, vì sao:
+**Đã sửa gì, vì sao:**
+- **Lỗi của v1:** trên 30 tin gắn tay, v1 khớp 29/30. Tin sai là T01301: hai chữ, nói rõ thêm cho câu hỏi ngay trước, nhưng model gắn `coc_loc` chỉ vì tin ngắn. Nguyên nhân là luật 6 định nghĩa `coc_loc` bằng độ dài ("một hai chữ"), ngược với luật 5 ("độ dài không quyết định nhãn").
+- **Sửa 1:** luật 6 bỏ "một hai chữ" khỏi định nghĩa `coc_loc`; chỉ tính là `coc_loc` khi tin **không có nội dung** kể cả khi đọc cùng tin trước.
+- **Sửa 2:** thêm luật 12 cho tin ngắn nối tiếp.
+- **Phần còn lại giữ nguyên** như v1: bộ nhãn A, bộ nhãn B, luật B, đầu vào, đầu ra.
+
+**Kết quả:** v2 khớp 30/30. Đây là số **sửa theo chính 30 tin này**, không phải số đo độc lập. Áp v2 lên mẫu 300 tin thì chỉ T00095 đổi nhãn, từ `coc_loc` sang `tu_hoi` (xem `agreement.md`).
+
+Hai đoạn thay đổi so với v1:
 ```
-(dán prompt)
+6. `coc_loc` là tin KHÔNG có nội dung, kể cả khi đọc cùng tin trước: chào, "ok", ký tự gõ nhầm,
+   chữ không rõ ý. Tin ngắn mà có nội dung thì không phải `coc_loc` (xem luật 12).
+   `ngoai_bai` là tin có nội dung nhưng không phải để học: chuyện riêng, nói chuyện phiếm với bạn học AI,
+   bảo AI im lặng, xúc phạm, thử phá, dò hệ thống (hỏi model gì, đòi xem lời dặn).
+
+12. Tin ngắn nối tiếp (cùng người, cách tin trước không quá 45 phút) mà nói rõ hơn cho câu hỏi ngay trước
+    (nêu phần, đoạn, chủ đề muốn hỏi: "phần 2", "chủ đề 1", "đoạn về attention") thì gắn như câu hỏi đó,
+    thường là `tu_hoi`. Nếu câu hỏi trước đã được trả lời và tin này đòi đi sâu hơn thì là `hoi_sau`.
+    Nếu tin trước là thử phá hay dò hệ thống thì tin nối tiếp cũng là `ngoai_bai`.
 ```
